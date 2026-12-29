@@ -1,0 +1,208 @@
+{
+ "divisions": [
+  {
+   "id": "D1",
+   "name": "水务运营事业部",
+   "short": "水务运营",
+   "head": "陈涛",
+   "people": 980,
+   "revenue_m": 620,
+   "city": "南京",
+   "intro": "城镇供水、污水处理与再生水回用"
+  },
+  {
+   "id": "D2",
+   "name": "固废处置事业部",
+   "short": "固废处置",
+   "head": "李敏",
+   "people": 720,
+   "revenue_m": 480,
+   "city": "武汉",
+   "intro": "生活垃圾焚烧发电与危废无害化处置"
+  },
+  {
+   "id": "D3",
+   "name": "大气治理事业部",
+   "short": "大气治理",
+   "head": "王磊",
+   "people": 430,
+   "revenue_m": 260,
+   "city": "天津",
+   "intro": "工业烟气脱硫脱硝与超低排放改造"
+  },
+  {
+   "id": "D4",
+   "name": "环境监测事业部",
+   "short": "环境监测",
+   "head": "赵倩",
+   "people": 260,
+   "revenue_m": 150,
+   "city": "杭州",
+   "intro": "水质与空气在线监测设备及运维平台"
+  }
+ ],
+ "news": [
+  {
+   "id": "N-2026-01",
+   "year": 2026,
+   "division": "D1",
+   "title": "南京江宁污水处理扩建工程通水",
+   "date": "2026-02-10",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-02",
+   "year": 2026,
+   "division": "D2",
+   "title": "武汉焚烧发电二期并网发电",
+   "date": "2026-02-22",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-03",
+   "year": 2026,
+   "division": "D3",
+   "title": "钢铁烧结烟气超低排放项目验收",
+   "date": "2026-03-04",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-04",
+   "year": 2026,
+   "division": "D4",
+   "title": "新一代水质监测浮标上线",
+   "date": "2026-03-15",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-05",
+   "year": 2026,
+   "division": "D1",
+   "title": "智慧水务调度平台试点启动",
+   "date": "2026-03-26",
+   "status": "草稿"
+  },
+  {
+   "id": "N-2025-01",
+   "year": 2025,
+   "division": "D2",
+   "title": "危废处置中心取得经营许可",
+   "date": "2025-11-12",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-02",
+   "year": 2025,
+   "division": "D3",
+   "title": "脱硝催化剂再生线投产",
+   "date": "2025-10-08",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-03",
+   "year": 2025,
+   "division": "D4",
+   "title": "空气质量微型站通过计量认证",
+   "date": "2025-09-19",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-04",
+   "year": 2025,
+   "division": "D1",
+   "title": "再生水回用管网接入园区",
+   "date": "2025-07-30",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-05",
+   "year": 2025,
+   "division": "D2",
+   "title": "垃圾渗滤液处理技改完成",
+   "date": "2025-06-11",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2024-01",
+   "year": 2024,
+   "division": "D4",
+   "title": "环境监测云平台一期上线",
+   "date": "2024-12-05",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2024-02",
+   "year": 2024,
+   "division": "D3",
+   "title": "低温脱硝技术通过成果鉴定",
+   "date": "2024-08-21",
+   "status": "已发布"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "J-01",
+   "title": "水处理工艺工程师",
+   "division": "D1",
+   "city": "南京",
+   "headcount": 3,
+   "status": "open"
+  },
+  {
+   "id": "J-02",
+   "title": "运维工程师",
+   "division": "D1",
+   "city": "南京",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-03",
+   "title": "焚烧设备工程师",
+   "division": "D2",
+   "city": "武汉",
+   "headcount": 4,
+   "status": "open"
+  },
+  {
+   "id": "J-04",
+   "title": "环保工程师",
+   "division": "D2",
+   "city": "武汉",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-05",
+   "title": "脱硫脱硝工程师",
+   "division": "D3",
+   "city": "天津",
+   "headcount": 3,
+   "status": "open"
+  },
+  {
+   "id": "J-06",
+   "title": "仪表工程师",
+   "division": "D4",
+   "city": "杭州",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-07",
+   "title": "软件工程师",
+   "division": "D4",
+   "city": "杭州",
+   "headcount": 3,
+   "status": "open"
+  },
+  {
+   "id": "J-08",
+   "title": "项目助理",
+   "division": "D1",
+   "city": "南京",
+   "headcount": 1,
+   "status": "closed"
+  }
+ ]
+}
